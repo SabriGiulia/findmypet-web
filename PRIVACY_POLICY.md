@@ -16,7 +16,7 @@ La Aplicación está destinada exclusivamente a personas de **16 años de edad o
 Nuestra Aplicación ofrece un **Modo de Acceso Libre (Invitado)** que permite explorar mascotas reportadas sin necesidad de crear una cuenta. Solo recopilamos datos adicionales cuando el usuario decide voluntariamente registrarse, iniciar sesión con Google o correo electrónico, publicar un reporte de mascota perdida/encontrada, crear un pasaporte/chapita QR o utilizar el chat interno.
 
 ### 2.1. Información Personal y de Cuenta
-* **Datos recopilados:** Nombre y apellido, dirección de correo electrónico, foto de perfil (opcional o provista mediante inicio de sesión con Google) y teléfono de contacto (opcional para chapitas QR o reportes). En caso de validación adicional de seguridad, documento de identidad (DNI) y selfie de verificación.
+* **Datos recopilados:** Nombre y apellido, dirección de correo electrónico, foto de perfil (opcional o provista mediante inicio de sesión con Google) y teléfono de contacto (opcional para chapitas QR o reportes). En caso de validación adicional de seguridad, documento de identidad (DNI) y selfie de verificación. La foto del DNI se usa únicamente para revisar la identidad y se elimina automáticamente de nuestros servidores una vez completada la verificación (aprobada o rechazada).
 * **Finalidad:** Autenticación de usuarios (mediante Firebase Authentication y Google Sign-In), gestión de la cuenta, prevención de fraudes, seguridad de la comunidad y comunicación entre usuarios para el reencuentro de mascotas.
 
 ### 2.2. Datos de Ubicación (Precisa y Aproximada)
@@ -76,7 +76,7 @@ Si querés conservar tu cuenta pero eliminar una parte de tu información:
   * **Teléfono de contacto:** en *Mi Perfil > Datos de la Cuenta* podés borrarlo o dejar de mostrarlo en tus reportes.
   * **Chapitas QR:** en *Mi Perfil* podés eliminar cada chapita QR y sus datos asociados.
   * **Notificaciones y ubicación:** podés desactivar las alertas por cercanía y revocar el permiso de ubicación desde los ajustes del teléfono.
-* **Por correo electrónico:** para borrar datos específicos (una publicación, conversaciones del chat, o las imágenes de DNI y selfie de verificación), escribinos a **soporte.findmypet@gmail.com** con el asunto *"Eliminar parte de mis datos"*, indicando el correo de tu cuenta y qué información querés eliminar. Lo procesamos en un plazo máximo de 7 días hábiles, sin borrar tu cuenta.
+* **Por correo electrónico:** para borrar datos específicos (una publicación, conversaciones del chat o la selfie de verificación), escribinos a **soporte.findmypet@gmail.com** con el asunto *"Eliminar parte de mis datos"*, indicando el correo de tu cuenta y qué información querés eliminar. Lo procesamos en un plazo máximo de 7 días hábiles, sin borrar tu cuenta.
 
 ---
 
