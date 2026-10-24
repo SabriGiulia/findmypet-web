@@ -1,6 +1,6 @@
 # Política de Privacidad y Condiciones de Uso — FindMyPet 🐾
 
-**Última actualización:** 19 de octubre de 2026
+**Última actualización:** 24 de octubre de 2026
 
 En **FindMyPet**, valoramos y respetamos la privacidad y la seguridad de nuestra comunidad. Este documento describe cómo recopilamos, utilizamos, almacenamos y protegemos la información cuando utilizás nuestra aplicación móvil **FindMyPet** (en adelante, la "Aplicación"), así como las normas sobre publicidad y prohibición de recompensas.
 
@@ -67,15 +67,39 @@ Cumpliendo con las políticas de Google Play y normativas de protección de dato
 1. **Desde la propia Aplicación (Eliminación inmediata):** Ingresando a la pestaña **Mi Cuenta (Perfil) > Eliminar cuenta definitivamente**, lo que borra de forma automática e irreversible tus credenciales en Firebase Auth, tu perfil, tus chats y tus reportes en Firestore.
 2. **Por correo electrónico (Sin abrir la Aplicación):** Enviando un correo a **soporte.findmypet@gmail.com** con el asunto *"Eliminar mi cuenta y datos"* indicando el correo electrónico con el que te registraste. Procesaremos la baja definitiva en un plazo máximo de 7 días hábiles.
 
+### 6.1. Eliminación parcial de datos (sin borrar la cuenta)
+
+Si querés conservar tu cuenta pero eliminar una parte de tu información:
+
+* **Desde la Aplicación:**
+  * **Foto de perfil:** en *Mi Perfil* podés reemplazarla por un avatar ilustrado.
+  * **Teléfono de contacto:** en *Mi Perfil > Datos de la Cuenta* podés borrarlo o dejar de mostrarlo en tus reportes.
+  * **Chapitas QR:** en *Mi Perfil* podés eliminar cada chapita QR y sus datos asociados.
+  * **Notificaciones y ubicación:** podés desactivar las alertas por cercanía y revocar el permiso de ubicación desde los ajustes del teléfono.
+* **Por correo electrónico:** para borrar datos específicos (una publicación, conversaciones del chat, o las imágenes de DNI y selfie de verificación), escribinos a **soporte.findmypet@gmail.com** con el asunto *"Eliminar parte de mis datos"*, indicando el correo de tu cuenta y qué información querés eliminar. Lo procesamos en un plazo máximo de 7 días hábiles, sin borrar tu cuenta.
+
 ---
 
-## 7. Cambios en esta Política de Privacidad
+## 7. Protección de Datos Personales y Tus Derechos
+
+Tratamos tus datos personales conforme a la **Ley N.º 25.326 de Protección de los Datos Personales de la República Argentina** y a las políticas de Google Play. Como titular de los datos, tenés derecho a:
+
+* **Acceso:** solicitar una copia de los datos personales que tenemos sobre vos.
+* **Rectificación:** corregir o actualizar tus datos (nombre, teléfono y foto se editan desde la Aplicación).
+* **Supresión:** pedir la eliminación total o parcial de tus datos, según la sección 6.
+* **Oposición:** desactivar notificaciones, publicidad personalizada (desde los ajustes de Google del teléfono) y el uso de la ubicación.
+
+Para ejercer estos derechos, escribinos a **soporte.findmypet@gmail.com**. Respondemos en un plazo máximo de 10 días hábiles. La **Agencia de Acceso a la Información Pública**, órgano de control de la Ley 25.326, atiende las denuncias y reclamos relacionados con el incumplimiento de las normas de protección de datos personales.
+
+---
+
+## 8. Cambios en esta Política de Privacidad
 
 Podemos actualizar esta Política de Privacidad ocasionalmente para reflejar mejoras en la Aplicación o cambios normativos. Publicaremos cualquier actualización en este mismo enlace indicando la fecha de vigencia.
 
 ---
 
-## 8. Contacto
+## 9. Contacto
 
 Si tenés consultas o solicitudes relacionadas con esta Política de Privacidad o el tratamiento de tus datos en **FindMyPet**, escribinos a:
 * **Correo electrónico de soporte:** [soporte.findmypet@gmail.com](mailto:soporte.findmypet@gmail.com)
