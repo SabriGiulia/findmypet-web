@@ -13,10 +13,10 @@ La Aplicación está destinada exclusivamente a personas de **16 años de edad o
 
 ## 2. Información que Recopilamos y su Finalidad
 
-Nuestra Aplicación ofrece un **Modo de Acceso Libre (Invitado)** que permite explorar mascotas reportadas sin necesidad de crear una cuenta. Solo recopilamos datos adicionales cuando el usuario decide voluntariamente registrarse, iniciar sesión con Google o correo electrónico, publicar un reporte de mascota perdida/encontrada, crear un pasaporte/chapita QR o utilizar el chat interno.
+Nuestra Aplicación ofrece un **Modo de Acceso Libre (Invitado)** que permite explorar mascotas reportadas sin necesidad de crear una cuenta. Solo recopilamos datos adicionales cuando el usuario decide voluntariamente registrarse, iniciar sesión con Google o correo electrónico, publicar un reporte de mascota perdida/encontrada o utilizar el chat interno.
 
 ### 2.1. Información Personal y de Cuenta
-* **Datos recopilados:** Nombre y apellido, dirección de correo electrónico, foto de perfil (opcional o provista mediante inicio de sesión con Google) y teléfono de contacto (opcional para chapitas QR o reportes). En caso de validación adicional de seguridad, documento de identidad (DNI) y selfie de verificación. La foto del DNI se usa únicamente para revisar la identidad y se elimina automáticamente de nuestros servidores una vez completada la verificación (aprobada o rechazada).
+* **Datos recopilados:** Nombre y apellido, dirección de correo electrónico, foto de perfil (opcional o provista mediante inicio de sesión con Google) y teléfono de contacto (opcional para reportes). En caso de validación adicional de seguridad, documento de identidad (DNI) y selfie de verificación. La foto del DNI se usa únicamente para revisar la identidad y se elimina automáticamente de nuestros servidores una vez completada la verificación (aprobada o rechazada).
 * **Finalidad:** Autenticación de usuarios (mediante Firebase Authentication y Google Sign-In), gestión de la cuenta, prevención de fraudes, seguridad de la comunidad y comunicación entre usuarios para el reencuentro de mascotas.
 
 ### 2.2. Datos de Ubicación (Precisa y Aproximada)
@@ -25,7 +25,7 @@ Nuestra Aplicación ofrece un **Modo de Acceso Libre (Invitado)** que permite ex
 
 ### 2.3. Fotos, Cámara e Imágenes
 * **Datos recopilados:** Fotografías de las mascotas tomadas con la cámara o seleccionadas de la galería del dispositivo, y lectura de códigos QR mediante la cámara.
-* **Finalidad:** Publicar avisos de mascotas perdidas o encontradas, realizar búsqueda y coincidencia visual asistida por Inteligencia Artificial (Google Gemini AI), generar afiches imprimibles en formato PDF y chapitas QR identificatorias.
+* **Finalidad:** Publicar avisos de mascotas perdidas o encontradas, realizar búsqueda y coincidencia visual asistida por Inteligencia Artificial (Google Gemini AI) y generar afiches imprimibles en formato PDF.
 
 ### 2.4. Mensajes y Notificaciones Push
 * **Datos recopilados:** Mensajes enviados a través del canal de chat interno de la Aplicación y tokens de notificaciones push del dispositivo (Expo / Firebase Cloud Messaging).
@@ -47,7 +47,7 @@ Con el objetivo de proteger a las familias y evitar estafas, extorsiones o reten
 
 Para sostener el funcionamiento gratuito de la plataforma, nuestra Aplicación muestra anuncios publicitarios de terceros a través de **Google Ads / Google AdMob** (`react-native-google-mobile-ads`).
 * **ID de publicidad y datos del dispositivo:** El SDK de Google Mobile Ads puede recopilar y compartir automáticamente identificadores de dispositivo (como el **ID de publicidad de Android / Advertising ID**), dirección IP aproximada, datos de diagnóstico e interacciones con los anuncios.
-* **Finalidad:** Mostrar anuncios publicitarios (por ejemplo, banners o anuncios al generar chapitas QR y exportar afiches en PDF), medir el rendimiento de las campañas publicitarias, realizar análisis estadísticos y prevenir el fraude publicitario.
+* **Finalidad:** Mostrar anuncios publicitarios (por ejemplo, banners o anuncios al publicar reportes y exportar afiches en PDF), medir el rendimiento de las campañas publicitarias, realizar análisis estadísticos y prevenir el fraude publicitario.
 * Podés restablecer o limitar el uso del ID de publicidad en cualquier momento desde los ajustes de tu teléfono Android (*Configuración > Google > Anuncios*).
 * Para más información sobre cómo Google procesa los datos en servicios publicitarios, consultá: [Cómo utiliza Google la información de sitios o aplicaciones que usan nuestros servicios](https://policies.google.com/technologies/partner-sites).
 
@@ -74,7 +74,6 @@ Si querés conservar tu cuenta pero eliminar una parte de tu información:
 * **Desde la Aplicación:**
   * **Foto de perfil:** en *Mi Perfil* podés reemplazarla por un avatar ilustrado.
   * **Teléfono de contacto:** en *Mi Perfil > Datos de la Cuenta* podés borrarlo o dejar de mostrarlo en tus reportes.
-  * **Chapitas QR:** en *Mi Perfil* podés eliminar cada chapita QR y sus datos asociados.
   * **Notificaciones y ubicación:** podés desactivar las alertas por cercanía y revocar el permiso de ubicación desde los ajustes del teléfono.
 * **Por correo electrónico:** para borrar datos específicos (una publicación, conversaciones del chat o la selfie de verificación), escribinos a **soporte.findmypet@gmail.com** con el asunto *"Eliminar parte de mis datos"*, indicando el correo de tu cuenta y qué información querés eliminar. Lo procesamos en un plazo máximo de 7 días hábiles, sin borrar tu cuenta.
 
